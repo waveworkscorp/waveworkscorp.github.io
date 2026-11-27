@@ -33,13 +33,13 @@ since: 2026-11-14
 - WS-006 범위·수익 모델·릴리스 계획 · serves: plan.scope-roadmap
 - WS-007 화면·컴포넌트 디자인 · serves: proto.device-demo
 - WS-008 시스템·데이터 설계 · serves: dev.frame
-- WS-009 CMS·호스팅·환경 · serves: dev.cms-hosting
 - WS-010 페이지·컴포넌트 · serves: dev.pages
 - WS-011 콘텐츠 작성·입력 · serves: dev.content
 - WS-012 관리 기능·서버 · serves: dev.admin-backend
-- WS-013 서비스 연동 · serves: dev.services
 - WS-014 성능·SEO 기술 점검 · serves: dev.performance-seo
 - WS-015 성능·기기·호환 · serves: dev.qa
+- WS-009 CMS·호스팅·환경 · serves: ship.hosting
+- WS-013 서비스 연동 · serves: ship.services
 - WS-016 현지화·스토어 준비 · serves: ship.release-verify
 - WS-017 데이터·URL 이전(301) · serves: ship.migration-redirects
 - WS-018 심사·배포 · serves: ship.deploy
