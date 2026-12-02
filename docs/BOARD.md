@@ -24,13 +24,13 @@ since: 2026-12-03
 ## 검토 대기
 
 ## 백로그
-- WS-020 문의·오류 · serves: ops.support
 - WS-021 유입·지표 · serves: ops.metrics
 - WS-022 콘텐츠 갱신·보안 패치 · serves: ops.content-ops
 - WS-023 성과 회고 · serves: ops.postmortem
 - WS-024 재사용 자산화 · serves: ops.reusable-assets
 
 ## 완료
+- WS-020 문의·오류 1차 점검: 빌드 95쪽 내부 링크 깨짐 0, 외부 링크 15개 정상(fonts.googleapis.com 루트 404는 preconnect용), 운영 주소 8개 200, 앱 5개 site:sync 법률 주소 검사 통과. 문의 메일함은 미확인(사용자 담당) · serves: ops.support · 2026-12-03
 - WS-001 콘셉트·목표 · serves: plan.concept-brief · 버림: board init 템플릿 카드, 사이트는 2026-10-09 출시 뒤 운영 중 · 2026-12-03
 - WS-002 시장·레퍼런스·타당성 · serves: plan.market · 버림: board init 템플릿 카드, 사이트는 2026-10-09 출시 뒤 운영 중 · 2026-12-03
 - WS-003 최종 모습 시안·확인 · serves: plan.vision-mockup · 버림: board init 템플릿 카드, 사이트는 2026-10-09 출시 뒤 운영 중 · 2026-12-03
