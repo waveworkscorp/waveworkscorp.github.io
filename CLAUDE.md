@@ -34,6 +34,8 @@ The skill runs without asking anything until the final publish approval.
 
 A push to `main` deploys via GitHub Pages (`.github/workflows/`). Keep `astro-site` at the same commit.
 
+Before each deploy that changes the site (not blog-only or docs-only), add a dated entry to `CHANGELOG.md`. Run `npm audit` at each monthly review (next 2027-01-07) and patch moderate or higher findings with a version at least two weeks old.
+
 ```
 git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -q origin HEAD:main HEAD:astro-site
 gh run list -R waveworkscorp/waveworkscorp.github.io -L 1

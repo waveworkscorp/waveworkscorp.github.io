@@ -22,9 +22,11 @@ since: 2026-12-03
 ## 진행
 
 ## 검토 대기
+### 검토: 보안 패치와 변경 내역
+- WS-022 콘텐츠 갱신·보안 패치: Astro 7.3.8 → 7.4.13(npm audit 중간 1건 → 0건), CHANGELOG.md 신설, 배포 전 기록·월간 audit 규칙을 CLAUDE.md에 추가, 빌드 69쪽·테스트 38개 통과, 미배포 · serves: ops.content-ops
+  - 다음: 사용자 — 승인 후 배포 여부 결정
 
 ## 백로그
-- WS-022 콘텐츠 갱신·보안 패치 · serves: ops.content-ops
 - WS-023 성과 회고 · serves: ops.postmortem
 - WS-024 재사용 자산화 · serves: ops.reusable-assets
 
