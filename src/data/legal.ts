@@ -19,8 +19,12 @@ export interface LegalPage {
   links: LegalLink[];
   langs: LegalLangLink[]; // 같은 문서의 언어 줄. 언어가 하나면 비운다
   back: string | null; // 이 문서가 딸린 게임 상세 주소. 여러 게임이 같이 쓰는 문서(/privacy/, /terms/)는 null
+  work: LegalWork | null; // 본문 아래 작품 소개 카드. back과 같은 작품
   body: string;
 }
+
+// 처리방침 열람이 작품 페이지 열람보다 많아(2026-12-03 8주 검토) 문서 끝에서 작품 소개로 이어 준다
+export interface LegalWork { href: string; name: string; tagline: string; icon: string; accent: string }
 
 function pick(html: string, re: RegExp): string {
   return re.exec(html)?.[1]?.trim() ?? '';
@@ -48,9 +52,9 @@ function buildLinks(url: string, docLang: LegalLang): { links: LegalLink[]; lang
   return { links: [], langs: [] };
 }
 
-function backPath(route: string, lang: Lang): string | null {
-  const work = WORKS.find((w) => stripLangPrefix(route).startsWith(`${w.slug}/`));
-  return work ? localePath(lang, `/${work.slug}/`) : null;
+function workOf(route: string, lang: Lang): LegalWork | null {
+  const w = WORKS.find((x) => stripLangPrefix(route).startsWith(`${x.slug}/`));
+  return w ? { href: localePath(lang, `/${w.slug}/`), name: w.name[lang], tagline: w.tagline[lang], icon: w.icon, accent: w.accent } : null;
 }
 
 function parse(file: string, html: string): LegalPage {
@@ -59,6 +63,7 @@ function parse(file: string, html: string): LegalPage {
   const main = pick(html, /<main>([\s\S]*?)<\/main>/);
   const heading = pick(main, /<h1>([\s\S]*?)<\/h1>/);
   const title = pick(html, /<title>([\s\S]*?)<\/title>/);
+  const work = workOf(route, lang);
   return {
     route,
     lang,
@@ -68,7 +73,8 @@ function parse(file: string, html: string): LegalPage {
     description: pick(html, /<meta name="description" content="([^"]*)"/) || title,
     heading,
     ...buildLinks(toUrl(route), docLang),
-    back: backPath(route, lang),
+    back: work?.href ?? null,
+    work,
     body: main.replace(/<h1>[\s\S]*?<\/h1>/, '').trim(),
   };
 }

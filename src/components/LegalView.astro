@@ -8,6 +8,8 @@ const { page } = Astro.props;
 const backLabel = page.lang === 'ko' ? '이전으로' : 'Back';
 // 장식 글꼴에는 가나·한자가 없어 ja·zh 문서 제목은 본문 글꼴로 쓴다
 const isCjk = page.docLang !== 'ko' && page.docLang !== 'en';
+const workLabel = page.lang === 'ko' ? '이 문서의 게임·앱' : 'About this title';
+const workCta = page.lang === 'ko' ? '소개 보기' : 'See details';
 ---
 <main class:list={['legal', { cjk: isCjk }]}>
   <section class="band">
@@ -32,6 +34,17 @@ const isCjk = page.docLang !== 'ko' && page.docLang !== 'en';
   </section>
 
   <article class="sheet" set:html={page.body} />
+
+  {page.work && (
+    <aside class="work-link" aria-label={workLabel}>
+      <p class="work-label">{workLabel}</p>
+      <a class="work" href={page.work.href} style={`--accent:${page.work.accent}`}>
+        <img src={page.work.icon} alt="" width="512" height="512" loading="lazy" />
+        <span><b>{page.work.name}</b><small>{page.work.tagline}</small></span>
+        <em>{workCta} <span aria-hidden="true">→</span></em>
+      </a>
+    </aside>
+  )}
 </main>
 <SiteFooter lang={page.lang} />
 
@@ -121,7 +134,27 @@ const isCjk = page.docLang !== 'ko' && page.docLang !== 'en';
   /* 목록 페이지(요괴 사냥꾼)의 문서 링크 묶음 */
   .sheet :global(ul:not(:has(li > p)) > li > a:only-child) { display: inline-block; padding: 4px 0; }
 
+  .work-link { max-width: 860px; margin: 48px auto 0; padding: 0 clamp(0px, 2vw, 8px); }
+  .work-label { margin: 0 0 12px; font-weight: 800; font-size: 15px; }
+  .work {
+    display: flex; align-items: center; gap: 16px; padding: 14px 18px; text-decoration: none; background: var(--accent);
+    border: var(--line); border-radius: 24px; box-shadow: 4px 4px 0 var(--ink);
+    transition: transform .12s ease-out, box-shadow .12s ease-out;
+  }
+  .work:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+  .work img { width: 64px; flex: none; border: 3px solid var(--ink); border-radius: 26%; }
+  .work > span { display: grid; min-width: 0; background: #fff; border-radius: 14px; padding: 6px 12px; }
+  .work small { opacity: .75; font-weight: 600; }
+  .work em {
+    margin-left: auto; flex: none; font-style: normal; font-weight: 800; white-space: nowrap;
+    background: #fff; border: var(--line); border-radius: 99px; padding: 6px 14px;
+  }
+
   @media (max-width: 860px) {
+    .work-link { margin: 40px 16px 0; padding: 0; }
+    .work { flex-wrap: wrap; }
+    .work > span { flex: 1 1 0; }
+    .work em { margin-left: 80px; }
     .band { padding: 104px 24px 140px; }
     .docs { max-width: none; }
     .buddy { width: 84px; top: 84px; bottom: auto; }

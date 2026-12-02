@@ -22,9 +22,10 @@ since: 2026-12-03
 ## 진행
 
 ## 검토 대기
+- WS-025 처리방침 페이지에서 해당 작품 소개 페이지로 연결(8주 검토 실험 1): 작품별 법률 문서 본문 아래 작품 소개 카드, 빌드·테스트 통과, 미배포 · serves: ops.content-ops
+  - 다음: 사용자 — 승인 후 push 여부 결정
 
 ## 백로그
-- WS-025 처리방침 페이지에서 해당 작품 소개 페이지로 연결(8주 검토 실험 1) · serves: ops.content-ops
 - WS-022 콘텐츠 갱신·보안 패치 · serves: ops.content-ops
 - WS-023 성과 회고 · serves: ops.postmortem
 - WS-024 재사용 자산화 · serves: ops.reusable-assets
