@@ -139,6 +139,7 @@ export const CONTACT_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzmJdiR
 // 스토어 개발자 페이지. App Store는 첫 앱이 공개돼야 개발자 페이지가 생기므로 그때 주소를 넣는다
 export const DEVELOPER_STORES: { readonly play?: string; readonly appStore?: string } = {
   play: 'https://play.google.com/store/apps/developer?id=%ED%99%8D%EB%A7%88%EC%B4%88',
+  appStore: 'https://apps.apple.com/developer/id1880625286',
 };
 
 // ko는 루트, en은 /en/ 아래에 같은 구조로 둔다

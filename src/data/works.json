@@ -637,8 +637,8 @@
               "en": "Internet"
             },
             "value": {
-              "ko": "퍼즐은 연결 없이 가능. 주간 랭킹, 로그인, 진행 저장에 필요",
-              "en": "Puzzles work offline. Needed for weekly rankings, sign-in and saving progress"
+              "ko": "퍼즐은 연결 없이 가능. 광고와 앱 내 구매에 필요",
+              "en": "Puzzles work offline. Needed for ads and in-app purchases"
             }
           },
           {
@@ -665,7 +665,10 @@
       "ko": "/cheepdoku/terms/",
       "en": "/en/cheepdoku/terms/"
     },
-    "stores": {}
+    "stores": {
+      "play": "https://play.google.com/store/apps/details?id=com.waveworks.cheepdoku",
+      "appStore": "https://apps.apple.com/app/id6826343352"
+    }
   },
   {
     "slug": "babylog",
@@ -894,6 +897,9 @@
       "ko": "/en/babylog/health-data/",
       "en": "/en/babylog/health-data/"
     },
-    "stores": {}
+    "stores": {
+      "play": "https://play.google.com/store/apps/details?id=com.waveworks.babylog",
+      "appStore": "https://apps.apple.com/app/id6825652544"
+    }
   }
 ]
