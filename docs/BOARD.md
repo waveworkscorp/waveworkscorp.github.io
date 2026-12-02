@@ -22,9 +22,10 @@ since: 2026-12-03
 ## 진행
 
 ## 검토 대기
+### 검토: 출시 8주 유입 검토
+- WS-021 유입·지표: docs/metrics/2026-12-03-launch-8week.md, portfolio.md 연결 · serves: ops.metrics
 
 ## 백로그
-- WS-021 유입·지표 · serves: ops.metrics
 - WS-022 콘텐츠 갱신·보안 패치 · serves: ops.content-ops
 - WS-023 성과 회고 · serves: ops.postmortem
 - WS-024 재사용 자산화 · serves: ops.reusable-assets
