@@ -22,10 +22,12 @@ since: 2026-12-03
 ## 진행
 
 ## 검토 대기
+### 검토: 재사용 자산화
+- WS-024 재사용 자산화: 후보 5건 점검 결과 요청 대장에 등록할 항목 없음, 근거 docs/metrics/2026-12-03-reusable-assets.md · serves: ops.reusable-assets
+  - 다음: 사용자 — 승인
 
 ## 백로그
 - WS-026 문의·오류(2026-12-10 주간 점검) · serves: ops.support · 대기: 외부 — 다음 주간 점검 · 재개: 2026-12-10
-- WS-024 재사용 자산화 · serves: ops.reusable-assets
 
 ## 완료
 - WS-023 성과 회고: docs/metrics/2026-12-03-retrospective.md, 사용자 결정 유지(법률 문서·작품 소개 역할, 월간 audit·주간 점검), 다음 측정 2027-01-07 · serves: ops.postmortem · 2026-12-03
