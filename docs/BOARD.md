@@ -16,20 +16,18 @@ since: 2026-12-03
 - [x] ops.support — 문의·오류 — 주 1회 점검: 미답변 리뷰·문의 0건, 새 크래시는 카드로 등록
 - [x] ops.metrics — 유입·지표 — 출시 후 2·4·8주 검토 문서가 docs/portfolio.md에 연결됨
 - [x] ops.postmortem — 성과 회고 — 회고 문서(성과 수치, 잘된 점·안 된 점); 유지·확대·종료는 사용자가 정함
-- [ ] ops.reusable-assets — 재사용 자산화 — 넘길 항목이 docs/platform/requests.md에 등록됨; 없으면 그 사실 기록
+- [x] ops.reusable-assets — 재사용 자산화 — 넘길 항목이 docs/platform/requests.md에 등록됨; 없으면 그 사실 기록
 - [x] ops.content-ops — 콘텐츠 갱신·보안 패치 — 업데이트마다 변경 내역과 릴리스 노트
 
 ## 진행
 
 ## 검토 대기
-### 검토: 재사용 자산화
-- WS-024 재사용 자산화: 후보 5건 점검 결과 요청 대장에 등록할 항목 없음, 근거 docs/metrics/2026-12-03-reusable-assets.md · serves: ops.reusable-assets
-  - 다음: 사용자 — 승인
 
 ## 백로그
 - WS-026 문의·오류(2026-12-10 주간 점검) · serves: ops.support · 대기: 외부 — 다음 주간 점검 · 재개: 2026-12-10
 
 ## 완료
+- WS-024 재사용 자산화: 후보 5건 점검, 요청 대장 등록 항목 없음(docs/metrics/2026-12-03-reusable-assets.md), 사용자 승인 · serves: ops.reusable-assets · 2026-12-03
 - WS-023 성과 회고: docs/metrics/2026-12-03-retrospective.md, 사용자 결정 유지(법률 문서·작품 소개 역할, 월간 audit·주간 점검), 다음 측정 2027-01-07 · serves: ops.postmortem · 2026-12-03
 - WS-022 콘텐츠 갱신·보안 패치: Astro 7.4.13(audit 0건), CHANGELOG.md 신설, 배포 전 기록·월간 audit 규칙, 사용자 승인·배포 · serves: ops.content-ops · 2026-12-03
 - WS-025 처리방침 → 작품 소개 연결: 작품별 법률 문서 15종 본문 아래 작품 소개 카드, 사용자 승인·배포. 효과는 2027-01-07 검토에서 확인 · serves: ops.content-ops · 2026-12-03
