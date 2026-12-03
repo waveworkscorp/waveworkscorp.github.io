@@ -13,7 +13,7 @@ since: 2026-12-03
 - [ ] 운영 2026-12-03~
 
 ## 체크리스트
-- [ ] ops.support — 문의·오류 — 주 1회 점검: 미답변 리뷰·문의 0건, 새 크래시는 카드로 등록
+- [x] ops.support — 문의·오류 — 주 1회 점검: 미답변 리뷰·문의 0건, 새 크래시는 카드로 등록
 - [x] ops.metrics — 유입·지표 — 출시 후 2·4·8주 검토 문서가 docs/portfolio.md에 연결됨
 - [ ] ops.postmortem — 성과 회고 — 회고 문서(성과 수치, 잘된 점·안 된 점); 유지·확대·종료는 사용자가 정함
 - [ ] ops.reusable-assets — 재사용 자산화 — 넘길 항목이 docs/platform/requests.md에 등록됨; 없으면 그 사실 기록
@@ -22,9 +22,12 @@ since: 2026-12-03
 ## 진행
 
 ## 검토 대기
+### 검토: 성과 회고
+- WS-023 성과 회고: docs/metrics/2026-12-03-retrospective.md(수치·잘된 점·부족한 점·유지/확대 선택지) · serves: ops.postmortem
+  - 다음: 사용자 — 유지·확대 결정
 
 ## 백로그
-- WS-023 성과 회고 · serves: ops.postmortem
+- WS-026 문의·오류(2026-12-10 주간 점검) · serves: ops.support · 대기: 외부 — 다음 주간 점검 · 재개: 2026-12-10
 - WS-024 재사용 자산화 · serves: ops.reusable-assets
 
 ## 완료
