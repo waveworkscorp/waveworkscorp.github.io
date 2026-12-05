@@ -901,5 +901,147 @@
       "play": "https://play.google.com/store/apps/details?id=com.waveworks.babylog",
       "appStore": "https://apps.apple.com/app/id6825652544"
     }
+  },
+  {
+    "slug": "forge-after-hours",
+    "category": "game",
+    "name": {
+      "ko": "대장간은 야근중",
+      "en": "Forge After Hours"
+    },
+    "tagline": {
+      "ko": "세 번의 타이밍으로 명검을 벼리는 도트 대장간 RPG",
+      "en": "A pixel-art forge RPG where three well-timed strikes make a blade"
+    },
+    "about": {
+      "ko": "세로 화면 도트 대장간 RPG입니다. 달구기·두드리기·담금질 세 단계의 타이밍으로 검을 벼리고 재료를 넣어 강화하면, 검의 점수에 따라 가문 슬롯과 용사 슬롯이 그 검을 들고 떠날 용사를 정합니다. 용사는 층마다 세 번 싸우는 자동 전투로 원정을 떠나고, 받아 온 편지로 이야기가 이어집니다.",
+      "en": "A portrait pixel-art forge RPG. Time your Heat, Hammer and Quench to forge a blade and enhance it with materials; its score spins a house slot and a hero slot that choose who carries it on an auto-battle expedition, three battles per floor, with letters carrying the story home."
+    },
+    "features": [
+      {
+        "title": {
+          "ko": "세 단계 제련",
+          "en": "Three-step forging"
+        },
+        "body": {
+          "ko": "달구기·두드리기·담금질 타이밍으로 0~12점",
+          "en": "Heat, Hammer and Quench timing scores 0 to 12"
+        }
+      },
+      {
+        "title": {
+          "ko": "재료 12종 강화",
+          "en": "12 enhancement materials"
+        },
+        "body": {
+          "ko": "치명·흡혈·보호막 등 능력을 골라 넣기",
+          "en": "Pick crit, lifesteal, shields and more"
+        }
+      },
+      {
+        "title": {
+          "ko": "용사 52명",
+          "en": "52 heroes"
+        },
+        "body": {
+          "ko": "전투 스타일 6종, 저마다 다른 말투와 편지",
+          "en": "Six fighting styles, each hero with their own voice and letters"
+        }
+      },
+      {
+        "title": {
+          "ko": "주간 랭킹",
+          "en": "Weekly ranking"
+        },
+        "body": {
+          "ko": "Android·iOS 통합 순위와 클라우드 저장",
+          "en": "One ranking for Android and iOS, with cloud save"
+        }
+      }
+    ],
+    "captions": [
+      {
+        "ko": "달구기·두드리기·담금질 타이밍으로 검을 벼립니다",
+        "en": "Time Heat, Hammer and Quench to forge a blade"
+      },
+      {
+        "ko": "재료를 넣어 검을 강화합니다",
+        "en": "Enhance the blade with materials"
+      },
+      {
+        "ko": "용사가 검을 들고 자동 전투로 원정을 떠납니다",
+        "en": "A hero takes the blade on an auto-battle expedition"
+      },
+      {
+        "ko": "용사 도감에서 만난 용사를 모읍니다",
+        "en": "Collect every hero you meet in the codex"
+      }
+    ],
+    "info": [
+      {
+        "title": {
+          "ko": "다운로드 전 확인",
+          "en": "Before you download"
+        },
+        "rows": [
+          {
+            "label": {
+              "ko": "지원 기기",
+              "en": "Devices"
+            },
+            "value": {
+              "ko": "Android 7.1 이상, iPhone·iPad",
+              "en": "Android 7.1+, iPhone and iPad"
+            }
+          },
+          {
+            "label": {
+              "ko": "광고",
+              "en": "Ads"
+            },
+            "value": {
+              "ko": "원할 때 보는 보상형 광고만",
+              "en": "Optional rewarded ads only"
+            }
+          },
+          {
+            "label": {
+              "ko": "앱 내 구매",
+              "en": "In-app purchases"
+            },
+            "value": {
+              "ko": "「장인은 도구빨 세트」(연마·다시 뽑기 광고 제거)",
+              "en": "Master's Toolkit (skips polish and re-roll ads)"
+            }
+          },
+          {
+            "label": {
+              "ko": "지원 언어",
+              "en": "Languages"
+            },
+            "value": {
+              "ko": "한국어, 영어, 일본어, 중국어 간체·번체",
+              "en": "Korean, English, Japanese, Simplified and Traditional Chinese"
+            }
+          }
+        ]
+      }
+    ],
+    "shots": 4,
+    "icon": "/works/forge-after-hours/icon.png",
+    "accent": "#e0782b",
+    "privacy": {
+      "ko": "/forge-after-hours/privacy/",
+      "en": "/en/forge-after-hours/privacy/"
+    },
+    "terms": {
+      "ko": "/forge-after-hours/terms/",
+      "en": "/en/forge-after-hours/terms/"
+    },
+    "deletion": {
+      "ko": "/forge-after-hours/deletion/",
+      "en": "/en/forge-after-hours/deletion/"
+    },
+    "stores": {}
   }
 ]
