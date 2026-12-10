@@ -24,6 +24,7 @@
 <tr><td>Player ID and public display name from Game Center (iOS) or Play Games (Android)</td><td>Showing leaderboards and linking saved data. Other players can see your public display name on leaderboards.</td><td>Apple, Google</td></tr>
 <tr><td>Country read from the device language setting</td><td>Country leaderboards (a country number is attached to the score)</td><td>Apple, Google</td></tr>
 <tr><td>Progress backup (level progress, coins, boosters, purchase history, statistics, achievements)</td><td>Restoring progress after a device change or reinstall</td><td>Game Center saved games (iCloud), Play Games saved games</td></tr>
+<tr><td>Progress backup in the version inside the Toss app (same items as above)</td><td>Restoring progress and purchases after changing devices in Toss. Identified only by a hash of an anonymous key issued by Toss; we do not receive Toss member details such as name or phone number.</td><td>Our save server (Google Cloud Firebase, Seoul region)</td></tr>
 <tr><td>Profile settings (nickname, photo, frame)</td><td>Display in the App</td><td>On device only. Not sent to backup or leaderboards.</td></tr>
 </table>
 <p>We do not collect contacts, photo library content, messages, GPS location, or payment card details. Apple or Google processes payments, and we never receive payment details.</p>
@@ -35,6 +36,7 @@
 <tr><td>Google LLC (Firebase Analytics, Crashlytics, Remote Config)</td><td>Analytics, crash reporting, remote settings</td><td>Game events, crash reports, Remote Config targeting values, installation identifier</td></tr>
 <tr><td>RevenueCat, Inc.</td><td>Purchase management and restoration</td><td>Purchase records</td></tr>
 <tr><td>Google LLC (Play Games Services)</td><td>Sign-in, leaderboards, saved games</td><td>Player ID, display name, saved data</td></tr>
+<tr><td>Google LLC (Firebase Cloud Functions, Firestore)</td><td>Storing progress backups for the version inside the Toss app</td><td>Hashed anonymous key, saved data</td></tr>
 <tr><td>Apple Inc. (Game Center, iCloud)</td><td>Sign-in, leaderboards, saved games</td><td>Player ID, display name, saved data</td></tr>
 </table>
 <p>These providers are located outside Korea, including in the United States, and information is transferred over the network while you use the App. If you do not want this transfer, uninstall the App. We do not sell this information.</p>
@@ -55,6 +57,7 @@
 <li>Installation identifier for remote settings (Firebase Remote Config): kept until deletion is requested, then deleted within 180 days.</li>
 <li>Purchase records (RevenueCat): kept as long as needed to restore purchases and meet legal obligations.</li>
 <li>Cloud backup: kept until you delete it in Play Games or iCloud.</li>
+<li>Progress backup in the Toss app version: kept for 12 months after the last save and deleted automatically if no new save is made in that time.</li>
 </ul>
 
 <h2>5. How to delete data</h2>
@@ -62,6 +65,7 @@
 <ul>
 <li>On-device data: uninstalling the App removes it.</li>
 <li>Cloud backup: on Android, use "Delete individual game data" in Play Games settings. On iPhone, use Manage Storage under iCloud in Settings.</li>
+<li>Progress backup in the Toss app version: it is identified only by a hash of an anonymous key issued by Toss, so we cannot find an individual backup. Deletion requests for it cannot be processed; it is deleted automatically after 12 months without a new save.</li>
 <li>Advertising ID: reset it in your device settings as described in section 3.</li>
 <li>Purchase records: email hongp0508@gmail.com with your Google Play order number (starts with <code>GPA.</code>) or Apple order ID. Within 30 days of receiving it, we delete the RevenueCat record and reply by email.</li>
 <li>Analytics and crash data: these are stored only under a random ID made for each device, so we cannot find you from an email. Uninstalling the App stops new records, and existing records are deleted after the periods in section 4.</li>
