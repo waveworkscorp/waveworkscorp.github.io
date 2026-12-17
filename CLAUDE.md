@@ -46,6 +46,6 @@ Runs share one `pages` concurrency group and deploy in order. A run stuck in `qu
 ## Rules
 
 - `git add` by path. Never commit `.omc/`.
-- No `update-wiki`, `docs/STATE.md` or wiki for this repo (user decision 2026-10-31). Pending site work goes in one line of the root `docs/STATE.md`.
-- The "다음 작업은?" question in this repo does not include the fixed "update-wiki 후 커밋" option (user instruction 2026-10-31). This overrides the output style's fixed last option.
+- No wiki for this repo (user decision 2026-10-31). `docs/STATE.md` is retired (work v2): pending site work is a card in this repo's `docs/BOARD.md`, and the handoff is its 진행 cards plus the review bundle.
+- Wrap-up starts only when the user answers 「여기서 끝」 (or "끝", "그만", "마무리"): run `update-wiki` (here it updates only `docs/BOARD.md` cards), then commit by path. The "다음 작업은?" question adds no fixed wrap-up option (user instruction 2026-10-31).
 - Copy in both languages changes together. Facts shown on work pages (ratings, ads, stores) come from the app's `site/site.json`; do not add unverified ones.
