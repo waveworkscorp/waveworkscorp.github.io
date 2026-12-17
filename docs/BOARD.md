@@ -25,6 +25,7 @@ since: 2026-12-03
 
 ## 백로그
 - WS-026 문의·오류(2026-12-10 주간 점검) · serves: ops.support · 대기: 외부 — 다음 주간 점검 · 재개: 2026-12-10
+- WS-027 접근성 수정: axe 검사에서 27개 페이지·78개 요소의 색 대비가 WCAG AA 기준에 미달함. 최저는 2.6:1(about `.b3` 흰 글자/#ff7a1a)이고, babylog `small`(#7f859e) 3.65:1, 링크 색 #1e7bff 3.93:1이 포함됨. 또한 가로 목록 `.strip`·`ol.steps`가 있는 6개 페이지는 키보드로 스크롤할 수 없음(scrollable-region-focusable). 브랜드 색 변경이 필요하면 수정 전에 사용자 확인을 받음. 검사 스크립트: 루트 `docs/log/PF-676/web/axe-pages.mjs.txt` (루트 PF-676, 보고서 PF-RP171 v2, 사용자 승인 2026-12-17) · serves: ops.content-ops
 
 ## 완료
 - WS-024 재사용 자산화: 후보 5건 점검, 요청 대장 등록 항목 없음(docs/metrics/2026-12-03-reusable-assets.md), 사용자 승인 · serves: ops.reusable-assets · 2026-12-03
