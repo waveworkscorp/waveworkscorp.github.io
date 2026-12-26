@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>배낭 원정대 Privacy Policy</title>
+<style>
+:root{color-scheme:light dark;--fg:#1c1c1e;--bg:#fff;--muted:#6b7280;--line:#e5e7eb;--accent:#a8480f}
+@media (prefers-color-scheme:dark){:root{--fg:#f2f2f7;--bg:#111;--muted:#9ca3af;--line:#333;--accent:#ffb347}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 system-ui,-apple-system,'Noto Sans KR',sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.5rem;margin:0 0 8px}h2{font-size:1.2rem;margin:32px 0 8px}h3{font-size:1.05rem;margin:20px 0 4px}
+p,li{word-break:keep-all}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+nav{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 24px;font-size:.92rem}a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.92rem}
+</style>
+</head>
+<body>
+<main>
+<h1>배낭 원정대 Privacy Policy</h1>
+<p class="meta">Effective date: 2026-12-26</p>
+
+<h2>1. Summary</h2>
+<p>You can play 배낭 원정대 (the "Game") without signing up or signing in. Playing does not require your name, email address or phone number. Your game progress is stored only on your device and in your own iCloud or Google backup, and the Developer does not run a server that keeps your progress.</p>
+<p>Some information is sent to the external services in section 3 for ads, usage statistics, crash reports, purchase checks and inquiries.</p>
+
+<h2>2. Information stored on your device and in your own account</h2>
+<ul>
+<li>Game progress: currencies (gold, gems, keys and similar), heroes and crew, tools and gear, buddies, training levels, region and trial progress, quest, attendance and expedition journal records, and the run in progress</li>
+<li>Purchase records: store transactions that have been granted or are waiting for approval, whether each one-time product has been received, and whether the journal patron row is active</li>
+<li>Settings: music, sound, vibration, screen shake, language, effect skipping</li>
+<li>The consent result that tells the Game whether it may request ads</li>
+</ul>
+<h3>iPhone and iPad: iCloud save</h3>
+<p>If your device is signed in to iCloud, your game progress and purchase records are stored in your iCloud so that you can continue on another device with the same Apple account or after reinstalling. You can manage iCloud use in the iCloud settings of your device.</p>
+<h3>Android: automatic backup</h3>
+<p>If Google backup is turned on in your device settings, Android backs up your game progress to your Google account. You can review, delete or turn off backups in your device settings.</p>
+<p>The Developer cannot access your iCloud or Google backup. Uninstalling the app erases the information on your device, but copies in iCloud or Google backup may remain.</p>
+
+<h2>3. Information sent to external services</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Service</th><th>Provider</th><th>Information sent</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td>Google AdMob, User Messaging Platform (UMP)</td><td>Google LLC</td><td>Advertising identifier (Android advertising ID; on iOS, the IDFA if you allow tracking), approximate location estimated from IP address, ad request, impression, view and click records, device and app information, diagnostics, ad consent status</td><td>Showing and counting rewarded ads, personalized ads, preventing invalid clicks, managing ad consent</td></tr>
+<tr><td>Firebase Analytics</td><td>Google LLC</td><td>App instance ID, advertising identifier (under the same conditions as above), basic information Firebase collects automatically (first open, usage time, ad impressions and clicks, in-app purchases, device model, OS version, country and similar), and the events below</td><td>Usage statistics and difficulty checks</td></tr>
+<tr><td>Firebase Crashlytics</td><td>Google LLC</td><td>Error type and message, a log of the situation, device model, OS version, installation ID</td><td>Finding and fixing app errors</td></tr>
+<tr><td>iCloud (iPhone, iPad)</td><td>Apple Inc.</td><td>Game progress and purchase records</td><td>Keeping your progress in your own Apple account and continuing on another device</td></tr>
+<tr><td>Android automatic backup</td><td>Google LLC</td><td>Game progress and purchase records</td><td>Keeping your progress in your own Google account and restoring it after a device change or reinstall</td></tr>
+<tr><td>WaveWorks shared server (Firebase)</td><td>Google LLC</td><td>IP address of the request</td><td>Checking server time, downloading the list of other WaveWorks games</td></tr>
+<tr><td>RevenueCat</td><td>RevenueCat, Inc.</td><td>Purchase history, an anonymous user ID created by RevenueCat, basic device and app information</td><td>Loading prices, confirming and restoring in-app purchases</td></tr>
+<tr><td>Google Play, Apple App Store</td><td>Google LLC, Apple Inc.</td><td>Payment information and receipts (handled by the store)</td><td>Payments and refunds for in-app products</td></tr>
+<tr><td>Contact form (Google Apps Script)</td><td>Google LLC</td><td>The name (optional), reply email address and message you enter, language, app version and build number, device model, OS version, country code</td><td>Receiving and answering your inquiry. Sent only when you submit an inquiry</td></tr>
+</tbody></table></div>
+<p>Payments are handled directly by the store. The Developer does not receive card numbers or other payment details.</p>
+
+<h3>Events sent to Firebase Analytics</h3>
+<p>The Game itself sends the events and values below. Inquiry text and email addresses are not sent.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Event</th><th>Values sent</th></tr></thead>
+<tbody>
+<tr><td>level_start, level_clear, level_fail</td><td>Region number and difficulty; for clear and fail, the number of waves cleared; for fail, the cause (the type of enemy that attacked last, or leaving the run)</td></tr>
+<tr><td>tutorial_begin, tutorial_complete</td><td>Guide step number</td></tr>
+<tr><td>reward_ad</td><td>Where the ad was offered (double victory gold, quick camp collection, supply box, shop pick), whether the reward was given</td></tr>
+<tr><td>ad_result</td><td>Ad type, result (rewarded, closed, no ad available, failed)</td></tr>
+<tr><td>iap_result</td><td>Product ID, result (success, cancelled, pending, already owned, failed)</td></tr>
+<tr><td>save_recovered, save_write_failed</td><td>How a save file was recovered, the error type of a failed save</td></tr>
+</tbody></table></div>
+
+<h2>4. Ad consent and tracking choices</h2>
+<p>In regions where ad consent is required, such as the European Economic Area (EEA), the UK and Switzerland, Google's consent form (UMP) appears. Firebase Analytics is off by default. In regions where consent is not required it turns on after the consent status has been checked, and in regions where consent is required it turns on only if you allow analytics storage. Crash reports (Crashlytics) are sent regardless of ad consent.</p>
+<ul>
+<li>Changing or withdrawing consent: in regions where consent is required, open <strong>Settings</strong> in the Game and tap "Change" next to "Ad consent" at any time.</li>
+<li>Android: you can reset or delete your advertising ID in the ads menu of your device settings.</li>
+<li>iOS: a tracking permission prompt appears on first launch. If you do not allow it, the iOS advertising identifier (IDFA) is not used. You can change your choice in Settings &gt; Privacy &amp; Security &gt; Tracking on your device.</li>
+</ul>
+<p>You can keep playing if you refuse consent or tracking. Rewarded ads may then be unavailable, or the ads shown may not be personalized.</p>
+
+<h2>5. Retention and deletion</h2>
+<ul>
+<li>Information on your device: kept until you uninstall the app or clear its data.</li>
+<li>Copies in iCloud or Google backup: kept in your own account and managed under the policies of Apple and Google and your account settings. The Developer cannot view or delete these copies.</li>
+<li>Firebase Analytics, Crashlytics and AdMob records: deleted under Google's retention periods. The Developer does not link these records to a name or email address.</li>
+<li>Purchase records: kept by the store and RevenueCat for as long as needed to confirm purchases and meet legal obligations.</li>
+<li>Inquiries: kept for as long as needed to handle the inquiry. You can ask us by email to delete them.</li>
+</ul>
+
+<h2>6. Service providers and international transfers</h2>
+<p>The Developer uses the services of the companies below for ads, analytics and crash reporting, purchase checks and inquiries. We do not sell personal information for money.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Recipient</th><th>Task</th><th>Country</th><th>Items</th><th>When and how</th><th>Retention</th></tr></thead>
+<tbody>
+<tr><td>Google LLC (AdMob)</td><td>Showing ads, managing ad consent</td><td>United States and other countries where Google operates servers</td><td>AdMob items in section 3</td><td>Network transfer when ad consent is checked or an ad is requested</td><td>Per Google's policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>)</td></tr>
+<tr><td>Google LLC (Firebase)</td><td>Analytics, crash reporting, server time and game list</td><td>United States and other countries where Google operates servers</td><td>Firebase items and events in section 3</td><td>Network transfer while using the app</td><td>Per Google's policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>)</td></tr>
+<tr><td>Google LLC (Apps Script)</td><td>Receiving inquiries</td><td>United States and other countries where Google operates servers</td><td>Contact form items in section 3</td><td>Network transfer when you submit an inquiry</td><td>As long as needed to handle the inquiry</td></tr>
+<tr><td>RevenueCat, Inc.</td><td>Confirming and restoring purchases</td><td>United States</td><td>RevenueCat items in section 3</td><td>Network transfer at app launch, purchase and restore</td><td>Per RevenueCat's policy (<a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>)</td></tr>
+</tbody></table></div>
+<p>If you do not want your information transferred abroad, you can uninstall the app to stop further transfers. You will then no longer be able to play the Game.</p>
+
+<h2>7. Children</h2>
+<p>The Game is intended for users aged 13 and over, and we do not knowingly collect personal information from children under 13. If you learn that information from a child under 13 has been collected, please email us at the address below and we will delete it after checking.</p>
+
+<h2>8. Your rights and contact</h2>
+<p>You can ask to access, correct, delete or stop the processing of your personal information by email or through the contact screen in the Game (touch and hold the app icon on your home screen and choose the contact shortcut). Depending on where you live, you may also have the right to complain to your local data protection authority. Analytics and crash records are stored only under randomly generated identifiers, so we may be unable to find them from an email address alone.</p>
+<ul>
+<li>Privacy officer: Paul Hong (representative)</li>
+<li>Developer: WaveWorks</li>
+<li>Email: hongp0508@gmail.com</li>
+<li>Address: 803-ho, 111-dong, 131 Maebong-ro, Seowon-gu, Cheongju-si, Chungcheongbuk-do 28669, Republic of Korea</li>
+</ul>
+
+<h2>9. Changes</h2>
+<p>If we change this policy, we update the content and effective date on this page and announce important changes in the Game or on the store listing.</p>
+</main>
+</body>
+</html>
